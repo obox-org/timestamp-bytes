@@ -8,7 +8,7 @@
   "author": "community",
   "publisher": "community",
   "source": "user",
-  "version": "1.1.0",
+  "version": "1.0.0",
   "description": {
     "zh-CN": "在底部状态栏注册实时时钟组件，并提供 Unix 时间戳与 SI/IEC 字节单位互转工具。",
     "en-US": "Contributes a live clock widget to the Status Bar alongside Unix timestamp and storage unit conversion.",
@@ -22,7 +22,11 @@
         "id": "timestamp-bytes.community.clock",
         "alignment": "right",
         "priority": 10,
-        "text": { "zh-CN": "时钟", "en-US": "Clock", "ja-JP": "時計" },
+        "text": {
+          "zh-CN": "时钟",
+          "en-US": "Clock",
+          "ja-JP": "時計"
+        },
         "tooltip": {
           "zh-CN": "点击打开时间戳与容量换算工具",
           "en-US": "Click to open Timestamp & Byte Converter",
@@ -36,7 +40,11 @@
     "apps": [
       {
         "id": "app.timestamp-bytes",
-        "name": { "zh-CN": "时间戳与字节换算", "en-US": "Timestamp & Bytes", "ja-JP": "タイムスタンプ変換" },
+        "name": {
+          "zh-CN": "时间戳与字节换算",
+          "en-US": "Timestamp & Bytes",
+          "ja-JP": "タイムスタンプ変換"
+        },
         "shortDescription": {
           "zh-CN": "Unix 秒/毫秒、ISO 8601 与 KB/KiB/MB/MiB 快速互转",
           "en-US": "Convert Unix epochs, ISO 8601 dates, and SI/IEC storage units",
@@ -45,7 +53,10 @@
         "icon": "Clock",
         "category": "utilities",
         "entry": "src/TimestampBytesApp.tsx",
-        "defaultSize": { "width": 700, "height": 500 }
+        "defaultSize": {
+          "width": 700,
+          "height": 500
+        }
       }
     ]
   }
