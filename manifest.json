@@ -16,6 +16,7 @@
   },
   "icon": "Clock",
   "category": "utilities",
+  "main": "extensions.js",
   "contributes": {
     "statusBar": [
       {
